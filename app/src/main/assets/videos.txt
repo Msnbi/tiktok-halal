@@ -1,2 +1,11 @@
 # ضع رابط فيديو يوتيوب في كل سطر، مثال:
 # https://youtube.com/shorts/VIDEO_ID
+
+# تلاوات قصيرة
+https://youtube.com/shorts/6aX6eFCZJLo
+https://youtube.com/shorts/PTG95IsRYK0
+https://youtube.com/shorts/t2FybDdEss0
+https://youtube.com/shorts/sAHhimc-tg8
+https://youtube.com/shorts/0logU6319fw
+https://youtube.com/shorts/fUq8R4ITuHg
+https://youtube.com/shorts/O2v1t4gLvRk
